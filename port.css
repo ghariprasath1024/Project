@@ -1,0 +1,50 @@
+body{
+    background-color: #000000;
+    color: #000000;
+}
+
+.project{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    justify-content: center;
+}
+.projectcard{
+    width: 500px;
+    height: fit-content;
+    background-color: #e8e8e8;
+    border-radius: 10px;
+    box-shadow: 10px 10px 0px rgb(180, 177, 177);
+    margin: 20px;
+}
+
+img{
+    margin: 20px;
+    width:92%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.5);
+}
+
+.topic{
+    padding-left:10px;
+}
+
+.projectcard p{
+    background-color:#bbb8b8;
+    padding:10px;
+    border-radius: 10px;
+    margin: 10px;
+
+}
+
+.title{
+    text-align: center;
+    font-family:monospace;
+    margin-top: 20px;
+}
+
+hr{
+    margin:0px 100px;
+}
